@@ -1,0 +1,15 @@
+name: student_management_app
+description: A minimal Flutter app for Student Management (backend: Django REST)
+version: 0.0.1
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.5
+  flutter_secure_storage: ^8.0.0
+
+flutter:
+  uses-material-design: true
